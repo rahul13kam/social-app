@@ -1,77 +1,138 @@
-# Bluesky Social App
+Social App
 
-Welcome friends! This is the codebase for the Bluesky Social app.
+Welcome, friends! 👋
+This repository contains the source code for the Social App.
 
-Get the app itself:
+Get the app
 
-- **Web: [bsky.app](https://bsky.app)**
-- **iOS: [App Store](https://apps.apple.com/us/app/bluesky-social/id6444370199)**
-- **Android: [Play Store](https://play.google.com/store/apps/details?id=xyz.blueskyweb.app)**
+Web: bsky.app
 
-## Development Resources
+iOS: App Store
 
-This is a [React Native](https://reactnative.dev/) application, written in the TypeScript programming language. It builds on the `atproto` TypeScript packages (like [`@atproto/api`](https://www.npmjs.com/package/@atproto/api)), which are also open source, but in [a different git repository](https://github.com/bluesky-social/atproto).
+Android: Play Store
 
-There is a small amount of Go language source code (in `./bskyweb/`), for a web service that returns the React Native Web application.
+Development Resources
 
-The [Build Instructions](./docs/build.md) are a good place to get started with the app itself.
+This is a React Native application written in TypeScript. It is built on top of the atproto TypeScript packages (such as @atproto/api
+), which are open source and maintained in a separate repository:
 
-The Authenticated Transfer Protocol ("AT Protocol" or "atproto") is a decentralized social media protocol. You don't *need* to understand AT Protocol to work with this application, but it can help. Learn more at:
+https://github.com/bluesky-social/atproto
 
-- [Overview and Guides](https://atproto.com/guides/overview)
-- [GitHub Discussions](https://github.com/bluesky-social/atproto/discussions) 👈 Great place to ask questions
-- [Protocol Specifications](https://atproto.com/specs/atp)
-- [Blogpost on self-authenticating data structures](https://bsky.social/about/blog/3-6-2022-a-self-authenticating-social-protocol)
+The repository also contains a small amount of Go code located in ./bskyweb/. This code is used for a web service that serves the React Native Web application.
 
-The Bluesky Social application encompasses a set of schemas and APIs built in the overall AT Protocol framework. The namespace for these "Lexicons" is `app.bsky.*`.
+To get started with development, please refer to the build documentation:
 
-## Contributions
+Build Instructions
 
-> [!NOTE]
-> While we do accept contributions, we prioritize high quality issues and pull requests. Adhering to the below guidelines will ensure a more timely review.
+About AT Protocol
 
-**Rules:**
+The Authenticated Transfer Protocol (AT Protocol / atproto) is a decentralized social media protocol. You don’t need to understand atproto to work on this application, but familiarity with it can be helpful.
 
-- We may not respond to your issue or PR.
-- We may close an issue or PR without much feedback.
-- We may lock discussions or contributions if our attention is getting DDOSed.
-- We're not going to provide support for build issues.
+Learn more at:
 
-**Guidelines:**
+Overview & Guides
 
-- Check for existing issues before filing a new one please.
-- Open an issue and give some time for discussion before submitting a PR.
-- Stay away from PRs like...
-  - Changing "Post" to "Skeet."
-  - Refactoring the codebase, e.g., to replace React Query with Redux Toolkit or something.
-  - Adding entirely new features without prior discussion. 
+GitHub Discussions
+ — a great place to ask questions
 
-Remember, we serve a wide community of users. Our day-to-day involves us constantly asking "which top priority is our top priority." If you submit well-written PRs that solve problems concisely, that's an awesome contribution. Otherwise, as much as we'd love to accept your ideas and contributions, we really don't have the bandwidth. That's what forking is for!
+Protocol Specifications
 
-## Forking guidelines
+Self-authenticating data structures (blog post)
 
-You have our blessing 🪄✨ to fork this application! However, it's very important to be clear to users when you're giving them a fork.
+The Social App uses schemas and APIs defined within the AT Protocol framework. These schemas (called Lexicons) live under the namespace:
 
-Please be sure to:
+app.bsky.*
 
-- Change all branding in the repository and UI to clearly differentiate from Bluesky.
-- Change any support links (feedback, email, terms of service, etc) to your own systems.
-- Replace any analytics or error-collection systems with your own so we don't get super confused.
+Contributions
 
-## Security disclosures
+Note
+We accept contributions, but we prioritize high-quality issues and pull requests. Following the guidelines below helps ensure more timely reviews.
 
-If you discover any security issues, please send an email to security@bsky.app. The email is automatically CC'd to the entire team and we'll respond promptly.
+Rules
 
-## Are you a developer interested in building on atproto?
+We may not respond to every issue or pull request.
 
-Bluesky is an open social network built on the AT Protocol, a flexible technology that will never lock developers out of the ecosystems that they help build. With atproto, third-party integration can be as seamless as first-party through custom feeds, federated services, clients, and more.
+Issues or pull requests may be closed without detailed feedback.
 
-## License (MIT)
+Discussions may be locked if they receive excessive attention.
 
-See [./LICENSE](./LICENSE) for the full license.
+We do not provide support for build-related issues.
 
-Bluesky Social PBC has committed to a software patent non-aggression pledge. For details see [the original announcement](https://bsky.social/about/blog/10-01-2025-patent-pledge).
+Guidelines
 
-## P.S.
+Please check for existing issues before opening a new one.
 
-We ❤️ you and all of the ways you support us. Thank you for making Bluesky a great place!
+Open an issue and allow time for discussion before submitting a pull request.
+
+Avoid pull requests that:
+
+Rename “Post” to “Skeet”
+
+Refactor major architecture (for example, replacing React Query with Redux Toolkit)
+
+Add entirely new features without prior discussion
+
+We serve a wide and diverse community, and our team continuously evaluates priorities. Well-scoped, clearly written pull requests that solve real problems are always appreciated. For ideas outside the current scope, forking is encouraged.
+
+Forking Guidelines
+
+You have our blessing 🪄✨ to fork this application.
+However, it’s important to be very clear to users when distributing a fork.
+
+Please ensure that you:
+
+Change all branding in both the repository and UI
+
+Update support links (feedback, email, terms of service, etc.) to your own
+
+Replace analytics and error-tracking systems with your own
+
+Security Disclosures
+
+If you discover a security issue, please report it via email:
+
+📧 security@bsky.app
+
+This email is automatically shared with the entire team, and we will respond promptly.
+
+Building on AT Protocol
+
+Social App is built on the AT Protocol, a flexible technology designed to ensure developers are never locked out of the ecosystems they help build. With atproto, third-party integrations can be as seamless as first-party ones, including:
+
+Custom feeds
+
+Federated services
+
+Third-party clients
+
+License
+
+This project is licensed under the MIT License.
+See LICENSE
+ for full details.
+
+Bluesky Social PBC has also committed to a software patent non-aggression pledge.
+For more information, see the original announcement:
+https://bsky.social/about/blog/10-01-2025-patent-pledge
+
+Maintained / Presented By
+
+Rahul Kamble
+Frontend Developer
+
+This repository is maintained by Rahul Kamble for learning, experimentation, and frontend development practice.
+
+P.S.
+
+We ❤️ you and all of the ways you support the open-source community.
+Thank you for helping make projects like this better!
+
+If you want, I can also:
+
+Rename AT Protocol references
+
+Make it 100% original / fork-safe
+
+Adjust wording for job applications
+
+Add screenshots & badges
